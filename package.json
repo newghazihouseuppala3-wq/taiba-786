@@ -1,0 +1,26 @@
+{
+  "name": "al-taiba-international",
+  "version": "1.0.0",
+  "description": "Al-Taiba International Tours & Travels — Hajj, Umrah & 40 Madina Ziyarats Web Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "al-taiba",
+    "hajj",
+    "umrah",
+    "ziyarat",
+    "tours-and-travels"
+  ],
+  "author": "Al-Taiba International Tours & Travels",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
